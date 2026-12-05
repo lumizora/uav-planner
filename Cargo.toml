@@ -1,0 +1,9 @@
+[workspace]
+members = ["packages/planner", "packages/map-generator"]
+exclude = ["vendor/gdal", "vendor/gdal/gdal-sys"]
+resolver = "3"
+
+[workspace.dependencies]
+clap = { version = "4.6", features = ["derive"] }
+gdal = { path = "vendor/gdal" }
+tempfile = "3"

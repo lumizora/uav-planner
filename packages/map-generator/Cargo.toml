@@ -1,0 +1,9 @@
+[package]
+name = "map-generator"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap.workspace = true
+gdal.workspace = true
+tempfile.workspace = true

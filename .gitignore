@@ -1,0 +1,7 @@
+/target/
+/data/
+.DS_Store
+/packages-private/web/node_modules/
+/packages-private/web/dist/
+/packages-private/web/.vite/
+/packages-private/web/.env.local
